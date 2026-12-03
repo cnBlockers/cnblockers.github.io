@@ -12,6 +12,7 @@ const TEXT = {
         company: "Company",
         sites: "Websites",
         names: "Names",
+        seenOn: "Seen on",
         note: "Note",
         genres: {
             electronics: "Electronics",
@@ -21,6 +22,7 @@ const TEXT = {
             social: "Social and video apps",
             shopping: "Shopping and payments",
             companies: "Companies",
+            shop: "Shop brands",
         },
     },
     ja: {
@@ -29,6 +31,7 @@ const TEXT = {
         company: "企業",
         sites: "Webサイト",
         names: "名前",
+        seenOn: "見かけたサイト",
         note: "備考",
         genres: {
             electronics: "家電・電子機器",
@@ -38,6 +41,7 @@ const TEXT = {
             social: "SNS・動画アプリ",
             shopping: "ショッピング・決済",
             companies: "企業",
+            shop: "ショップのブランド",
         },
     },
 }
@@ -81,13 +85,14 @@ const rows = computed(() => {
                 <th>{{ text.company }}</th>
                 <th>{{ text.sites }}</th>
                 <th>{{ text.names }}</th>
+                <th>{{ text.seenOn }}</th>
                 <th>{{ text.note }}</th>
             </tr>
         </thead>
         <tbody>
             <tr v-for="c in rows" :key="c.company">
                 <td>{{ c.company }}</td>
-                <td v-for="items in [c.domains, c.names]">
+                <td v-for="items in [c.domains, c.names, c.seenOn]">
                     <template v-for="(item, i) in items"
                         ><span v-if="i" class="sep">, </span>{{ item }}</template
                     >

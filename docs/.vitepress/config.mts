@@ -1,33 +1,28 @@
 import { defineConfig } from "vitepress"
 
+const releases = "https://github.com/cnBlockers/cnBlock/releases"
+
 export default defineConfig({
-    title: "cBlock",
+    title: "cnBlock",
+    lang: "en",
+    description: "Hides Chinese content on any website.",
     cleanUrls: true,
     head: [["link", { rel: "icon", type: "image/png", href: "/icon.png" }]],
 
+    // A page takes the first locale whose path it starts with, so cnblock/ja comes first
     locales: {
-        root: {
-            label: "English",
-            lang: "en",
-            description: "Hides Chinese content on any website.",
-            themeConfig: {
-                nav: [
-                    { text: "How cBlock Decides", link: "/how-it-works" },
-                    { text: "China-linked Companies", link: "/companies" },
-                    { text: "Privacy Policy", link: "/privacy-policy" },
-                ],
-            },
-        },
-        ja: {
+        "cnblock/ja": {
             label: "日本語",
             lang: "ja",
+            link: "/cnblock/ja/",
             description:
                 "あらゆるWebサイトで中国語・中国系のコンテンツを非表示にするブラウザ拡張機能",
             themeConfig: {
                 nav: [
-                    { text: "判定のしくみ", link: "/ja/how-it-works" },
-                    { text: "中国系の企業", link: "/ja/companies" },
-                    { text: "プライバシーポリシー", link: "/ja/privacy-policy" },
+                    { text: "判定のしくみ", link: "/cnblock/ja/how-it-works" },
+                    { text: "中国系の企業", link: "/cnblock/ja/companies" },
+                    { text: "リリースノート", link: releases },
+                    { text: "プライバシーポリシー", link: "/cnblock/ja/privacy-policy" },
                 ],
                 outline: { level: [2, 3], label: "目次" },
                 darkModeSwitchLabel: "表示モード",
@@ -39,12 +34,26 @@ export default defineConfig({
                 skipToContentLabel: "本文へ移動",
             },
         },
+        cnblock: {
+            label: "English",
+            lang: "en",
+            link: "/cnblock/",
+            description: "Hides Chinese content on any website.",
+            themeConfig: {
+                nav: [
+                    { text: "How cnBlock Decides", link: "/cnblock/how-it-works" },
+                    { text: "China-linked Companies", link: "/cnblock/companies" },
+                    { text: "Release Notes", link: releases },
+                    { text: "Privacy Policy", link: "/cnblock/privacy-policy" },
+                ],
+            },
+        },
     },
 
     themeConfig: {
         logo: "/icon.png",
         outline: [2, 3],
         docFooter: { prev: false, next: false },
-        footer: { copyright: "© 2026 The cBlock Authors" },
+        footer: { copyright: "© 2026 The cnBlock Authors" },
     },
 })

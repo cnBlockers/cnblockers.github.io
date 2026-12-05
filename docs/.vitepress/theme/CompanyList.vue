@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue"
 import { useData } from "vitepress"
-import list from "../../companies.json"
+import list from "../../cnblock/companies.json"
 
 const { lang } = useData()
 

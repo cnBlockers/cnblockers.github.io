@@ -1,6 +1,6 @@
-# cBlock
+# cnBlock
 
-cBlockはあらゆるWebサイトで中国語・中国系のコンテンツを非表示にするブラウザ拡張機能です。
+cnBlockはあらゆるWebサイトで中国語・中国系のコンテンツを非表示にするブラウザ拡張機能です。
 
 ## インストール
 
@@ -9,22 +9,22 @@ cBlockはあらゆるWebサイトで中国語・中国系のコンテンツを�
 | [![Chrome ウェブストアで入手][cws-img]{width=198 height=60}][cws] | [![Microsoft Edge から入手][edge-img]{width=226 height=60}][edge] | [![Firefox アドオンを入手][amo-img]{width=172 height=60}][amo] |
 
 [cws]: https://chromewebstore.google.com/detail/oondbgdckgnijklignemhffjlkioodgp
-[cws-img]: /images/chrome-web-store.png
+[cws-img]: /cnblock/images/chrome-web-store.png
 [edge]: https://microsoftedge.microsoft.com/addons/detail/cfjhbdjkjeapgmhgaljakgeppkhfhlaa
-[edge-img]: /images/microsoft-edge-add-ons.png
-[amo]: https://addons.mozilla.org/firefox/addon/cblock/
-[amo-img]: /images/firefox-add-ons.png
+[edge-img]: /cnblock/images/microsoft-edge-add-ons.png
+[amo]: https://addons.mozilla.org/firefox/addon/cnblock/
+[amo-img]: /cnblock/images/firefox-add-ons.png
 
 ## 必要な権限
 
 | 権限                        | 用途                                                                  |
 | --------------------------- | --------------------------------------------------------------------- |
-| `storage`                   | cBlockの設定とWebサイトへの問い合わせの結果を保存します               |
+| `storage`                   | cnBlockの設定とWebサイトへの問い合わせの結果を保存します              |
 | `activeTab`                 | ポップアップが現在のタブとそのWebサイトを調べられるようにします       |
 | `declarativeNetRequest`     | 中国系Webサイトへのアクセスをブロックします                           |
 | `http://*/*`、`https://*/*` | すべてのWebサイトで中国語・中国系のコンテンツを見つけて非表示にします |
 
-## cBlockのしくみ
+## cnBlockのしくみ
 
 次の4つのしくみで中国語・中国系のコンテンツを非表示にし、[中国系Webサイト](#非表示にするもの)への接続をブロックします。詳しくは[判定のしくみ](./how-it-works)をご覧ください。
 
@@ -37,22 +37,22 @@ cBlockはあらゆるWebサイトで中国語・中国系のコンテンツを�
 
 ## ポップアップ
 
-<img src="/images/popup-ja.png" alt="cBlockのポップアップ" width="320">
+<img src="/cnblock/images/popup-ja.png" alt="cnBlockのポップアップ" width="320">
 
-| 項目                              | 内容                                                                                                                            |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Webサイト名**                   | 現在開いているタブのWebサイト                                                                                                   |
-| **オン/オフのスイッチ**           | このWebサイトでcBlockのオン/オフを切り替えます。Shiftキーを押しながらクリックすると、すべてのWebサイトでオン/オフを切り替えます |
-| **状態**                          | cBlockがオンかオフか、またはこのページで利用できないことを表示します                                                            |
-| **すべてのWebサイトのデフォルト** | すべてのWebサイトに適用される表示方法                                                                                           |
-| **Webサイトごとの表示方法**       | このWebサイトだけに適用される表示方法。再度クリックでデフォルトに戻ります                                                       |
-| **設定**                          | 設定ページを開くボタン                                                                                                          |
+| 項目                              | 内容                                                                                                                             |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| **Webサイト名**                   | 現在開いているタブのWebサイト                                                                                                    |
+| **オン/オフのスイッチ**           | このWebサイトでcnBlockのオン/オフを切り替えます。Shiftキーを押しながらクリックすると、すべてのWebサイトでオン/オフを切り替えます |
+| **状態**                          | cnBlockがオンかオフか、またはこのページで利用できないことを表示します                                                            |
+| **すべてのWebサイトのデフォルト** | すべてのWebサイトに適用される表示方法                                                                                            |
+| **Webサイトごとの表示方法**       | このWebサイトだけに適用される表示方法。再度クリックでデフォルトに戻ります                                                        |
+| **設定**                          | 設定ページを開くボタン                                                                                                           |
 
 ## 設定
 
 | 項目                                         | 内容                                                         |
 | -------------------------------------------- | ------------------------------------------------------------ |
-| **cBlockをオンにする**                       | すべてのWebサイトでcBlockを使うかどうかを切り替えます        |
+| **cnBlockをオンにする**                      | すべてのWebサイトでcnBlockを使うかどうかを切り替えます       |
 | **非表示にした数をツールバーアイコンに表示** | 現在のタブで非表示にした数をツールバーのアイコンに表示します |
 
 ### デフォルトの表示方法
@@ -108,11 +108,11 @@ news.yahoo.co.jp blur
 news.example.com mark
 ```
 
-> 一覧のWebサイトでは親ドメインでcBlockをオフにしていてもcBlockが動作します。下位ドメインの指定が優先されるので、上の入力例では後述の[オフにするWebサイト](#オフにするwebサイト)に `example.com` があっても、`news.example.com` では `mark` で動作します。
+> 一覧のWebサイトでは親ドメインでcnBlockをオフにしていてもcnBlockが動作します。下位ドメインの指定が優先されるので、上の入力例では後述の[オフにするWebサイト](#オフにするwebサイト)に `example.com` があっても、`news.example.com` では `mark` で動作します。
 
 ### オフにするWebサイト
 
-cBlockを使わないWebサイトを1行に1つずつ入力します。下の入力例では `www.example.com` でもオフになります。
+cnBlockを使わないWebサイトを1行に1つずつ入力します。下の入力例では `www.example.com` でもオフになります。
 
 ```text
 example.com

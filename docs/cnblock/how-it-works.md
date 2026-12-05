@@ -1,6 +1,6 @@
-# How cBlock Decides
+# How cnBlock Decides
 
-cBlock finds and hides Chinese content in the four ways below. All decisions are made inside your browser.
+cnBlock finds and hides Chinese content in the four ways below. All decisions are made inside your browser.
 
 | Method                              | What it looks at                                                       |
 | ----------------------------------- | ---------------------------------------------------------------------- |
@@ -20,7 +20,7 @@ A company is not included just because a Chinese company has invested in it. Onl
 
 China-linked websites are the websites of China-linked companies, and websites whose domain ends in `.cn`, `.中国`, or `.中國`.
 
-The [list of China-linked companies](/companies) shows each one’s websites and the names cBlock looks for.
+The [list of China-linked companies](/cnblock/companies) shows each one’s websites and the names cnBlock looks for.
 
 ## Text filter
 
@@ -39,7 +39,7 @@ It does not read text in these elements:
 
 ### Telling Chinese apart
 
-cBlock judges each unit of text, such as a paragraph or a list item (a “block” below), in this order:
+cnBlock judges each unit of text, such as a paragraph or a list item (a “block” below), in this order:
 
 1. A block without Han characters (kanji) is not Chinese.
 2. A part the page marks as Chinese as used in Taiwan, with `lang="zh-TW"`, is not treated as Chinese.
@@ -54,7 +54,7 @@ cBlock judges each unit of text, such as a paragraph or a list item (a “block�
 
 ### Telling Traditional apart
 
-With “Show Traditional Chinese” on, cBlock hides only the Chinese blocks that are in Simplified Chinese. This option is off by default.
+With “Show Traditional Chinese” on, cnBlock hides only the Chinese blocks that are in Simplified Chinese. This option is off by default.
 
 1. A block the page marks as Traditional with `lang` (`zh-Hant`, `zh-TW`, `zh-HK`, `zh-MO`) is Traditional.
 2. A block marked as Simplified (`zh-Hans`, `zh-CN`, `zh-SG`) is Simplified.
@@ -70,7 +70,7 @@ With “Show Traditional Chinese” on, cBlock hides only the Chinese blocks tha
 
 ### What gets hidden
 
-- cBlock hides the post, card, or list item that holds a Chinese block.
+- cnBlock hides the post, card, or list item that holds a Chinese block.
 - To avoid hiding most of a page, blocks over 2,000 characters are not judged.
 - On the websites below, the unit to hide is set in advance for each website, so the layout stays intact (e.g. one YouTube video, one search result).
     - YouTube, Reddit, X, TVer, pixiv, Wikipedia, Yahoo! News Japan, Rakuten Ichiba, GitHub, Hacker News
@@ -79,11 +79,11 @@ With “Show Traditional Chinese” on, cBlock hides only the Chinese blocks tha
 
 ### Links to China-linked websites
 
-cBlock hides links to China-linked websites, other than the website you’re on, together with the card around them. If there is no card, it hides just the link.
+cnBlock hides links to China-linked websites, other than the website you’re on, together with the card around them. If there is no card, it hides just the link.
 
 ### Hidden in any language
 
-With “Chinese text” on, cBlock also hides these:
+With “Chinese text” on, cnBlock also hides these:
 
 | Website | What it hides                                                                                                                                                          |
 | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -94,7 +94,7 @@ With “Chinese text” on, cBlock also hides these:
 
 Runs with the “Names of China-linked companies and products” option, which is off by default.
 
-cBlock has a built-in list of names of China-linked companies and products (the “name list” below). When this option is on, cBlock hides blocks that mention a name in the name list, on any website.
+cnBlock has a built-in list of names of China-linked companies and products (the “name list” below). When this option is on, cnBlock hides blocks that mention a name in the name list, on any website.
 
 ### Matching names
 
@@ -117,18 +117,18 @@ These check, website by website, what the page text alone can’t tell.
 - “Website lookups” can be turned on per website, and all are off by default.
 - Lookups are made only for items on screen and items just about to scroll into view.
 - Lookup results are saved in your browser for 30 days, so the same thing is not asked twice.
-- When a website returns an error, cBlock stops lookups for a while (5 minutes or more).
+- When a website returns an error, cnBlock stops lookups for a while (5 minutes or more).
 
 ### Amazon
 
-cBlock hides products whose title has a China-linked brand name from the name list. On a product page, the main part of the page is hidden.
+cnBlock hides products whose title has a China-linked brand name from the name list. On a product page, the main part of the page is hidden.
 
 - It works on amazon.co.jp, amazon.com, and amazon.co.uk.
 - A name in a product title refers to the brand, so [names with other meanings](#names-with-other-meanings) also hide a product with no clue needed.
 - China-linked brands in the search filter list are hidden too.
 
 ::: info When “Website lookups” is on
-cBlock reads the seller’s information page and hides products from sellers that meet any of these:
+cnBlock reads the seller’s information page and hides products from sellers that meet any of these:
 
 - The country of the address is China (`CN`).
 - The phone number starts with China’s country code (+86).
@@ -144,21 +144,21 @@ cBlock reads the seller’s information page and hides products from sellers tha
 
 ### Steam
 
-cBlock hides games whose developer or publisher is a China-linked studio. When “Website lookups” is off, it hides only game pages.
+cnBlock hides games whose developer or publisher is a China-linked studio. When “Website lookups” is off, it hides only game pages.
 
 - Endings like “Ltd.” in company names are ignored, and the rest must match exactly.
 - Studios outside China that only have investment from a Chinese company are not included.
 
 ::: info When “Website lookups” is on
-Game cards in search results, on the front page, and on category and curator pages are hidden too. For each card’s game, cBlock asks Steam for its developer and publisher.
+Game cards in search results, on the front page, and on category and curator pages are hidden too. For each card’s game, cnBlock asks Steam for its developer and publisher.
 :::
 
 ### X
 
-cBlock hides posts from a fixed list of about 50 accounts, such as Chinese government ministries and spokespeople, embassies, consulates, ambassadors, and state media and their editors.
+cnBlock hides posts from a fixed list of about 50 accounts, such as Chinese government ministries and spokespeople, embassies, consulates, ambassadors, and state media and their editors.
 
 ::: info When “Website lookups” is on
-Among posts the text filter shows, cBlock checks the authors of these:
+Among posts the text filter shows, cnBlock checks the authors of these:
 
 - Posts marked as Chinese with `lang`
 - Posts with Han characters but no kana
@@ -170,7 +170,7 @@ It checks each author’s “About this account” on X. If the account’s loca
 
 ### pixiv
 
-When a work or its artist meets the rules below, cBlock hides their cards and comments. On a work page or the artist’s profile page, it hides the main part of the page.
+When a work or its artist meets the rules below, cnBlock hides their cards and comments. On a work page or the artist’s profile page, it hides the main part of the page.
 
 Works are judged in this order, and hidden if Chinese:
 
@@ -190,12 +190,12 @@ Artists are judged as follows:
 > A bio is “mostly Chinese” when more of its lines are Chinese than contain kana.
 
 ::: info When “Website lookups” is on
-Outside profile pages too, cBlock fetches the profile of each shown work’s artist and judges it by the rules above.
+Outside profile pages too, cnBlock fetches the profile of each shown work’s artist and judges it by the rules above.
 :::
 
 ### GitHub
 
-With “Chinese text” on, cBlock hides the main part of a page whose own text is Chinese.
+With “Chinese text” on, cnBlock hides the main part of a page whose own text is Chinese.
 
 - It judges by the repository description, or the title of an issue, pull request, or discussion.
 - On a repository’s main page, it also hides the page when more than half the README lines are Chinese. One “简体中文” link line in an English README is not enough.
@@ -205,11 +205,11 @@ With “Chinese text” on, cBlock hides the main part of a page whose own text 
 
 Runs with the “Block pages of China-linked websites” option, which is on by default.
 
-- cBlock blocks pages of China-linked websites before they load. Pages embedded in a page (frames) are blocked too.
+- cnBlock blocks pages of China-linked websites before they load. Pages embedded in a page (frames) are blocked too.
 - Images and scripts are not blocked.
 - It matches by the end of the domain: `bilibili.com` and `www.bilibili.com` are blocked, but `bilibili.com.example.org` is not.
 - Every website under `.cn`, `.中国`, or `.中國` is blocked, such as `example.cn`, but `example.cn.com` and `cn.bing.com` are not.
-- Turning cBlock off for a website in the popup does not stop the block. To stop it, turn off this option or cBlock itself.
+- Turning cnBlock off for a website in the popup does not stop the block. To stop it, turn off this option or cnBlock itself.
 
 ## Limits
 

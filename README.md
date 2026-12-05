@@ -1,6 +1,6 @@
-# cBlock Docs
+# cnBlock Docs
 
-The docs site of the cBlock browser extension.
+The docs site of the cnBlock browser extension.
 
 ## Development
 
@@ -12,4 +12,4 @@ pnpm ship # Build and publish to the gh-pages branch
 
 ## License
 
-Copyright (c) 2026 The cBlock Authors. All rights reserved.
+Copyright (c) 2026 The cnBlock Authors. All rights reserved.

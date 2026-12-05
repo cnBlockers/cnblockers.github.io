@@ -1,0 +1,1 @@
+var e=`/cnblock/images/chrome-web-store.png`,t=`/cnblock/images/microsoft-edge-add-ons.png`,n=`/cnblock/images/firefox-add-ons.png`,r=`/cnblock/images/popup-en.png`,i=`/cnblock/images/popup-ja.png`;export{e as a,t as i,r as n,n as r,i as t};

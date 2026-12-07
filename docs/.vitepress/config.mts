@@ -7,7 +7,11 @@ export default defineConfig({
     lang: "en",
     description: "Hides Chinese content on any website.",
     cleanUrls: true,
-    head: [["link", { rel: "icon", type: "image/png", href: "/icon.png" }]],
+    head: [
+        ["link", { rel: "icon", href: "/favicon.ico", sizes: "32x32" }],
+        ["link", { rel: "icon", type: "image/png", href: "/icon.png", sizes: "128x128" }],
+        ["link", { rel: "apple-touch-icon", href: "/apple-touch-icon.png" }],
+    ],
 
     // A page takes the first locale whose path it starts with, so cnblock/ja comes first
     locales: {

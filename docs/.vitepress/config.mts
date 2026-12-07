@@ -56,6 +56,7 @@ export default defineConfig({
 
     themeConfig: {
         logo: "/icon.png",
+        socialLinks: [{ icon: "github", link: "https://github.com/cnBlockers/cnBlock" }],
         outline: [2, 3],
         docFooter: { prev: false, next: false },
         footer: { copyright: "© 2026 The cnBlock Authors" },

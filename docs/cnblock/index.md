@@ -43,12 +43,23 @@ cnBlock uses the four methods below to hide Chinese content and block connection
 | ---------------------------- | ----------------------------------------------------------------------------------------- |
 | **Website name**             | The website in the current tab                                                            |
 | **On/off switch**            | Turns cnBlock on or off for this website. Shift-click turns it on or off for all websites |
-| **Status**                   | Shows whether cnBlock is on or off, or not available on this page                         |
+| **Status**                   | Shows whether cnBlock is on or off, or not available on this page, with the version below |
 | **Default for all websites** | The mode used on all websites                                                             |
 | **Mode for this website**    | The mode used only on this website. Click it again to go back to the default              |
-| **Options**                  | Opens the Options page                                                                    |
+| **Hidden Items** (☰)        | Opens the list of items hidden on this page in its own window, with how many there are    |
+| **Options** (⚙)              | Opens the Options page                                                                    |
+
+### Hidden Items
+
+<img src="/cnblock/images/list-en.png" alt="Hidden Items window" width="420">
+
+- Lists the items hidden on this page and why, and follows the page as it changes.
+- Point at an item to outline it on the page. Click it to scroll the page to it and show it for a few seconds.
+- For an item hidden by a name, **Allow** always allows that name on all websites.
 
 ## Options
+
+The **?** next to an item opens its part of [How cnBlock Decides](./how-it-works). The icons next to the title open this website and the release notes.
 
 | Item                                          | What it does                                                            |
 | --------------------------------------------- | ----------------------------------------------------------------------- |
@@ -64,6 +75,9 @@ cnBlock uses the four methods below to hide Chinese content and block connection
 | **Mark**  | Items are outlined with a dashed line and stay usable                     |
 | **Empty** | Items are hidden, but their space stays blank so the layout doesn’t break |
 
+<img src="/cnblock/images/blur.png" alt="An item blurred in Blur mode" width="495">
+<img src="/cnblock/images/mark.png" alt="An item outlined in Mark mode" width="495">
+
 ### What to hide
 
 | Item                                             | What it does                                                                |
@@ -71,12 +85,25 @@ cnBlock uses the four methods below to hide Chinese content and block connection
 | **Chinese text**                                 | Hides posts, articles, and other items with Chinese text                    |
 | └ **Show Traditional Chinese**                   | Hides only Simplified Chinese                                               |
 | **Names of China-linked companies and products** | Hides items that mention a China-linked company or product (off by default) |
-| └ Each genre                                     | The genres to hide                                                          |
-| └ **Toggle All**                                 | Turns all genres on or off                                                  |
+| └ **Choose Names** ↗                             | Opens the list of all names in a new tab. See [Choose Names](#choose-names) |
 | **Block pages of China-linked websites**         | Blocks China-linked websites before they load                               |
 | **Links to China-linked websites**               | Hides links to China-linked websites                                        |
 
 > China-linked websites are websites of companies founded or based in China, and websites whose domain ends in `.cn`, `.中国`, or `.中國`.
+
+### Choose Names
+
+<img src="/cnblock/images/names-en.png" alt="Choose Names page" width="960">
+
+- Checked names are hidden. Uncheck a name to always allow it on all websites.
+- The check box in the header turns all shown names on or off.
+- **Search** shows names that match all words. Put `!` before a word to leave it out, or write `/regex/` for a regular expression.
+- The genre chips show only names in those genres. **Always Allowed** shows only unchecked names.
+- The filter button turns the search and chips on or off, keeping what they hold.
+- Click a company or website in a row to add it to the search, or a genre to pick its chip.
+- Click a column header to sort by it. Click again to reverse, and a third time to go back.
+- **Columns** shows or hides the Company, Genre, Seen On, and Last Seen columns. Seen On and Last Seen are hidden at first.
+- A name with a dotted underline has other meanings, so it is hidden only with a second sign nearby, like “China” or another listed name.
 
 ### Website lookups
 

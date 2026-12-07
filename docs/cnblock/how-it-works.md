@@ -20,7 +20,7 @@ A company is not included just because a Chinese company has invested in it. Onl
 
 China-linked websites are the websites of China-linked companies, and websites whose domain ends in `.cn`, `.中国`, or `.中國`.
 
-The [list of China-linked companies](/cnblock/companies) shows each one’s websites and the names cnBlock looks for.
+The [list of China-linked companies](./companies) shows each one’s websites and the names cnBlock looks for.
 
 ## Text filter
 
@@ -168,6 +168,10 @@ It checks each author’s “About this account” on X. If the account’s loca
 > When X’s lookup limit (50 per 15 minutes) gets down to 5, lookups stop until the limit resets.
 :::
 
+::: warning Account risk
+This lookup uses X’s private API through your signed-in account. X’s rules ban automation outside its public API and say it may lead to a permanent suspension. Use it at your own risk.
+:::
+
 ### pixiv
 
 When a work or its artist meets the rules below, cnBlock hides their cards and comments. On a work page or the artist’s profile page, it hides the main part of the page.
@@ -191,6 +195,10 @@ Artists are judged as follows:
 
 ::: info When “Website lookups” is on
 Outside profile pages too, cnBlock fetches the profile of each shown work’s artist and judges it by the rules above.
+:::
+
+::: warning Account risk
+This lookup uses pixiv’s private API through your signed-in account. pixiv’s terms ban loading its servers beyond normal use, and accounts that sent many requests in a short time have been warned or suspended. Use it at your own risk.
 :::
 
 ### GitHub

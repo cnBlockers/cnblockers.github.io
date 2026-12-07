@@ -24,36 +24,36 @@
             "TiMi Studio Group",
             "LightSpeed Studios",
             "Morefun Studios",
-            "honor of kings",
-            "monster hunter outlanders",
+            "Honor of Kings",
+            "Monster Hunter Outlanders",
             "モンスターハンター アウトランダーズ",
             "モンハンアウトランダーズ",
-            "arena breakout",
+            "Arena Breakout",
             "Call of Duty: Mobile",
-            "hunyuan",
-            "yuanbao",
+            "Hunyuan",
+            "Yuanbao",
             "腾讯元宝",
-            "wechat",
-            "weixin",
+            "WeChat",
+            "Weixin",
             "微信",
             "ウィーチャット",
-            "joox",
+            "JOOX",
             "腾讯视频",
-            "wetv",
-            "qq music",
+            "WeTV",
+            "QQ Music",
             "QQ音乐",
             "Webnovel",
-            "kugou",
+            "Kugou",
             "酷狗",
             "腾讯",
             "騰訊",
             "テンセント",
-            "tdesign",
+            "TDesign",
             "ncnn",
-            "mmkv",
-            "sogou",
+            "MMKV",
+            "Sogou",
             "搜狗",
-            "china literature",
+            "China Literature",
             "阅文集团"
         ],
         "seenOn": [
@@ -94,45 +94,45 @@
         ],
         "names": [
             "Nuverse",
-            "ui-tars",
-            "deerflow",
+            "UI-TARS",
+            "DeerFlow",
             "Midscene.js",
-            "doubao",
-            "seedance",
-            "seedream",
+            "Doubao",
+            "Seedance",
+            "Seedream",
             "豆包",
-            "coze",
-            "gauth",
-            "dreamina",
-            "byteplus",
-            "volcengine",
+            "Coze",
+            "Gauth",
+            "Dreamina",
+            "BytePlus",
+            "Volcengine",
             "Trae",
             "Cici",
-            "tiktok",
-            "douyin",
-            "capcut",
-            "lemon8",
-            "hypic",
-            "feishu",
+            "TikTok",
+            "Douyin",
+            "CapCut",
+            "Lemon8",
+            "Hypic",
+            "Feishu",
             "抖音",
             "飞书",
             "剪映",
             "ティックトック",
-            "toutiao",
+            "Toutiao",
             "今日头条",
             "Lark",
             "Musical.ly",
             "ByteDance",
             "バイトダンス",
-            "rspack",
-            "rsbuild",
-            "rspress",
-            "rsdoctor",
-            "rslib",
-            "rstest",
+            "Rspack",
+            "Rsbuild",
+            "Rspress",
+            "Rsdoctor",
+            "Rslib",
+            "Rstest",
             "Modern.js",
-            "arco design",
-            "cloudwego"
+            "Arco Design",
+            "CloudWeGo"
         ],
         "seenOn": [
             "hn.algolia.com",
@@ -169,41 +169,41 @@
             "goofish.com"
         ],
         "names": [
-            "qwen",
-            "tongyi",
+            "Qwen",
+            "Tongyi",
             "通义千问",
             "通義千問",
             "通义万相",
-            "youku",
+            "Youku",
             "优酷",
-            "aliexpress",
-            "taobao",
-            "tmall",
+            "AliExpress",
+            "Taobao",
+            "Tmall",
             "淘宝",
             "淘寶",
             "タオバオ",
-            "xianyu",
-            "goofish",
+            "Xianyu",
+            "Goofish",
             "闲鱼",
             "Ele.me",
             "饿了么",
-            "fliggy",
+            "Fliggy",
             "飞猪",
-            "cainiao",
+            "Cainiao",
             "菜鸟",
             "天猫",
-            "freshippo",
+            "Freshippo",
             "盒马",
             "盒馬",
-            "apache dubbo",
-            "nacos",
-            "rocketmq",
-            "seata",
+            "Apache Dubbo",
+            "Nacos",
+            "RocketMQ",
+            "Seata",
             "ahooks",
-            "formily",
-            "element ui",
-            "elemefe",
-            "gaode",
+            "Formily",
+            "Element UI",
+            "ElemeFE",
+            "Gaode",
             "高德地图",
             "Amap",
             "Alibaba",
@@ -219,7 +219,7 @@
             "AliOS",
             "UCWeb",
             "AutoNavi",
-            "aliyun",
+            "Aliyun",
             "阿里云",
             "阿里雲"
         ],
@@ -241,11 +241,11 @@
             "alipay.com"
         ],
         "names": [
-            "alipay",
+            "Alipay",
             "支付宝",
-            "ant design",
-            "oceanbase",
-            "umijs",
+            "Ant Design",
+            "OceanBase",
+            "UmiJS",
             "Egg.js"
         ],
         "seenOn": [
@@ -271,19 +271,19 @@
         "names": [
             "文心一言",
             "ERNIE",
-            "paddlepaddle",
-            "paddleocr",
+            "PaddlePaddle",
+            "PaddleOCR",
             "飞桨",
-            "kunlunxin",
+            "Kunlunxin",
             "昆仑芯",
             "昆崙芯",
-            "simeji",
-            "facemoji",
+            "Simeji",
+            "Facemoji",
             "Baidu",
             "百度",
             "バイドゥ",
-            "echarts",
-            "apollo go",
+            "ECharts",
+            "Apollo Go",
             "萝卜快跑"
         ],
         "seenOn": [
@@ -312,17 +312,17 @@
             "NetEase Games",
             "Everstone Studio",
             "Joker Studio",
-            "eggy party",
+            "Eggy Party",
             "蛋仔派对",
-            "naraka bladepoint",
-            "sea of remnants",
+            "Naraka Bladepoint",
+            "Sea of Remnants",
             "ネットイース",
             "荒野行動",
             "第五人格",
             "シー オブ レムナンツ",
-            "marvel rivals",
-            "where winds meet",
-            "once human",
+            "Marvel Rivals",
+            "Where Winds Meet",
+            "Once Human",
             "Identity V",
             "Ananta",
             "网易云音乐",
@@ -371,7 +371,7 @@
             "klingai.com"
         ],
         "names": [
-            "kling ai",
+            "Kling AI",
             "Kolors",
             "Kuaishou",
             "快手"
@@ -452,7 +452,7 @@
         ],
         "names": [
             "Xiaohongshu",
-            "rednote",
+            "RedNote",
             "小红书",
             "小紅書"
         ],
@@ -542,8 +542,8 @@
         ],
         "names": [
             "Meitu",
-            "beautyplus",
-            "beautycam",
+            "BeautyPlus",
+            "BeautyCam",
             "美图秀秀"
         ],
         "seenOn": [
@@ -599,7 +599,7 @@
         ],
         "domains": [],
         "names": [
-            "tianya club",
+            "Tianya Club",
             "天涯社区",
             "天涯论坛"
         ],
@@ -617,7 +617,7 @@
         ],
         "domains": [],
         "names": [
-            "dramabox",
+            "DramaBox",
             "Dianzhong",
             "点众科技"
         ],
@@ -878,7 +878,7 @@
             "moonshot.ai"
         ],
         "names": [
-            "kimi k2",
+            "Kimi K2",
             "Moonshot AI"
         ],
         "seenOn": [
@@ -897,12 +897,12 @@
             "z.ai"
         ],
         "names": [
-            "chatglm",
-            "glm-4",
-            "glm-5",
+            "ChatGLM",
+            "GLM-4",
+            "GLM-5",
             "Zhipu",
             "智谱",
-            "cogvideox"
+            "CogVideoX"
         ],
         "seenOn": [
             "qiita.com",
@@ -923,7 +923,7 @@
             "talkie-ai.com"
         ],
         "names": [
-            "hailuo",
+            "Hailuo",
             "MiniMax",
             "Talkie"
         ],
@@ -960,9 +960,9 @@
         ],
         "domains": [],
         "names": [
-            "internlm",
-            "internvl",
-            "mineru"
+            "InternLM",
+            "InternVL",
+            "MinerU"
         ],
         "seenOn": [
             "qiita.com",
@@ -1015,7 +1015,7 @@
             "vidu.com"
         ],
         "names": [
-            "vidu"
+            "Vidu"
         ],
         "seenOn": [
             "amazon.ca",
@@ -1033,7 +1033,7 @@
             "pixverse.ai"
         ],
         "names": [
-            "pixverse"
+            "PixVerse"
         ],
         "seenOn": [
             "qiita.com",
@@ -1070,7 +1070,7 @@
         ],
         "names": [
             "SenseTime",
-            "sensenova",
+            "SenseNova",
             "商汤",
             "センスタイム"
         ],
@@ -1128,8 +1128,8 @@
         "domains": [],
         "names": [
             "ModelBest",
-            "minicpm",
-            "openbmb",
+            "MiniCPM",
+            "OpenBMB",
             "面壁智能"
         ],
         "seenOn": [
@@ -1146,7 +1146,7 @@
         ],
         "domains": [],
         "names": [
-            "fastgpt",
+            "FastGPT",
             "环界云计算"
         ],
         "seenOn": [
@@ -1218,7 +1218,7 @@
         ],
         "domains": [],
         "names": [
-            "deeproute",
+            "DeepRoute",
             "元戎启行",
             "元戎啓行",
             "元戎啟行"
@@ -1333,9 +1333,9 @@
             "temu.co.jp"
         ],
         "names": [
-            "pinduoduo",
-            "temu",
-            "whaleco",
+            "Pinduoduo",
+            "Temu",
+            "Whaleco",
             "拼多多"
         ],
         "seenOn": [
@@ -1532,7 +1532,7 @@
         "names": [
             "Meituan",
             "美团",
-            "dianping",
+            "Dianping",
             "大众点评",
             "美団"
         ],
@@ -1553,9 +1553,9 @@
             "ctrip.com"
         ],
         "names": [
-            "ctrip",
+            "Ctrip",
             "携程",
-            "qunar",
+            "Qunar",
             "去哪儿"
         ],
         "seenOn": [
@@ -1590,7 +1590,7 @@
         "domains": [],
         "names": [
             "Dewu",
-            "poizon",
+            "POIZON",
             "得物"
         ],
         "seenOn": [
@@ -1627,8 +1627,8 @@
             "didiglobal.com"
         ],
         "names": [
-            "didi global",
-            "didi chuxing",
+            "DiDi Global",
+            "DiDi Chuxing",
             "滴滴"
         ],
         "seenOn": [
@@ -1690,7 +1690,7 @@
             "hellogroup.com"
         ],
         "names": [
-            "tantan",
+            "Tantan",
             "探探"
         ],
         "seenOn": [
@@ -1725,7 +1725,7 @@
         "names": [
             "Kingsoft",
             "キングソフト",
-            "wps office",
+            "WPS Office",
             "金山云"
         ],
         "seenOn": [
@@ -1750,17 +1750,17 @@
         ],
         "names": [
             "Wondershare",
-            "filmora",
+            "Filmora",
             "フィモーラ",
-            "pdfelement",
-            "recoverit",
-            "uniconverter",
+            "PDFelement",
+            "Recoverit",
+            "UniConverter",
             "Dr.Fone",
-            "democreator",
-            "virbo",
-            "mobiletrans",
-            "edrawmax",
-            "edrawmind",
+            "DemoCreator",
+            "Virbo",
+            "MobileTrans",
+            "EdrawMax",
+            "EdrawMind",
             "Edraw.AI"
         ],
         "seenOn": [
@@ -1780,7 +1780,7 @@
             "360totalsecurity.com"
         ],
         "names": [
-            "qihoo",
+            "Qihoo",
             "奇虎"
         ],
         "seenOn": [
@@ -1818,7 +1818,7 @@
         "domains": [],
         "names": [
             "QingCloud",
-            "kubesphere",
+            "KubeSphere",
             "青云"
         ],
         "seenOn": [
@@ -1835,7 +1835,7 @@
         ],
         "domains": [],
         "names": [
-            "uniontech software",
+            "UnionTech Software",
             "deepin",
             "统信"
         ],
@@ -1853,7 +1853,7 @@
         ],
         "domains": [],
         "names": [
-            "openkylin",
+            "openKylin",
             "麒麟软件"
         ],
         "seenOn": [
@@ -1931,9 +1931,9 @@
         ],
         "names": [
             "iMyFone",
-            "lockwiper",
-            "anyrecover",
-            "fixppo"
+            "LockWiper",
+            "AnyRecover",
+            "Fixppo"
         ],
         "seenOn": [
             "chiebukuro.yahoo.co.jp",
@@ -1954,7 +1954,7 @@
         ],
         "names": [
             "Apowersoft",
-            "gitmind"
+            "GitMind"
         ],
         "seenOn": [
             "chiebukuro.yahoo.co.jp",
@@ -1973,8 +1973,8 @@
         ],
         "names": [
             "DVDFab",
-            "streamfab",
-            "musicfab"
+            "StreamFab",
+            "MusicFab"
         ],
         "seenOn": [
             "5ch.net",
@@ -1997,8 +1997,8 @@
         ],
         "names": [
             "Digiarty",
-            "videoproc",
-            "aiarty"
+            "VideoProc",
+            "Aiarty"
         ],
         "seenOn": [
             "chiebukuro.yahoo.co.jp",
@@ -2020,11 +2020,11 @@
         ],
         "names": [
             "Tenorshare",
-            "4ddig",
-            "reiboot",
-            "4ukey",
-            "ultdata",
-            "icarefone"
+            "4DDiG",
+            "ReiBoot",
+            "4uKey",
+            "UltData",
+            "iCareFone"
         ],
         "seenOn": [
             "note.com",
@@ -2044,7 +2044,7 @@
         ],
         "names": [
             "Aiseesoft",
-            "fonelab"
+            "FoneLab"
         ],
         "seenOn": [
             "chiebukuro.yahoo.co.jp",
@@ -2082,7 +2082,7 @@
         ],
         "names": [
             "Leawo",
-            "cleverget"
+            "CleverGet"
         ],
         "seenOn": [
             "chiebukuro.yahoo.co.jp",
@@ -2103,7 +2103,7 @@
         ],
         "names": [
             "ZWSOFT",
-            "zwcad"
+            "ZWCAD"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -2125,7 +2125,7 @@
         ],
         "names": [
             "Everimaging",
-            "fotor"
+            "Fotor"
         ],
         "seenOn": [
             "amazon.ca",
@@ -2162,9 +2162,9 @@
         ],
         "names": [
             "iMobie",
-            "anytrans",
-            "phonerescue",
-            "droidkit"
+            "AnyTrans",
+            "PhoneRescue",
+            "DroidKit"
         ],
         "seenOn": [
             "chiebukuro.yahoo.co.jp",
@@ -2227,14 +2227,14 @@
         ],
         "names": [
             "Xiaomi",
-            "redmi",
-            "mijia",
+            "Redmi",
+            "Mijia",
             "シャオミ",
             "POCO",
             "XRING",
             "MIUI",
-            "hyperos",
-            "pocophone",
+            "HyperOS",
+            "Pocophone",
             "小米汽车",
             "小米汽車"
         ],
@@ -2258,13 +2258,13 @@
         "names": [
             "Huawei",
             "ファーウェイ",
-            "harmonyos",
-            "openharmony",
+            "HarmonyOS",
+            "OpenHarmony",
             "HiSilicon",
-            "mindspore",
-            "openeuler",
-            "kubeedge",
-            "opengemini"
+            "MindSpore",
+            "openEuler",
+            "KubeEdge",
+            "openGemini"
         ],
         "seenOn": [
             "5ch.net",
@@ -2303,7 +2303,7 @@
         ],
         "names": [
             "OPPO",
-            "oneplus",
+            "OnePlus",
             "ワンプラス"
         ],
         "seenOn": [
@@ -2324,9 +2324,9 @@
         ],
         "names": [
             "vivo",
-            "iqoo",
+            "iQOO",
             "Funtouch OS",
-            "vivo nex"
+            "vivo NEX"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -2363,7 +2363,7 @@
         ],
         "names": [
             "Meizu",
-            "flyme"
+            "Flyme"
         ],
         "seenOn": [
             "kakaku.com",
@@ -2381,7 +2381,7 @@
         "names": [
             "ZTE",
             "nubia",
-            "redmagic",
+            "REDMAGIC",
             "レッドマジック"
         ],
         "seenOn": [
@@ -2404,11 +2404,11 @@
         ],
         "names": [
             "Transsion",
-            "tecno",
-            "infinix",
+            "TECNO",
+            "Infinix",
             "oraimo",
             "itel",
-            "tecno mobile"
+            "TECNO Mobile"
         ],
         "seenOn": [
             "asia.nikkei.com",
@@ -2570,7 +2570,7 @@
         ],
         "domains": [],
         "names": [
-            "boe technology",
+            "BOE Technology",
             "京东方"
         ],
         "seenOn": [
@@ -2644,7 +2644,7 @@
             "boox.com"
         ],
         "names": [
-            "boox",
+            "BOOX",
             "文石"
         ],
         "seenOn": [
@@ -2664,7 +2664,7 @@
         ],
         "names": [
             "XREAL",
-            "nreal",
+            "Nreal",
             "エックスリアル"
         ],
         "seenOn": [
@@ -2880,7 +2880,7 @@
         "domains": [],
         "names": [
             "Tinno Mobile",
-            "tinno"
+            "Tinno"
         ],
         "seenOn": [
             "hn.algolia.com",
@@ -3172,7 +3172,7 @@
         "names": [
             "Lenovo",
             "レノボ",
-            "thinkpad"
+            "ThinkPad"
         ],
         "seenOn": [
             "5ch.net",
@@ -3189,8 +3189,8 @@
         "domains": [],
         "names": [
             "ACEMAGIC",
-            "nipogi",
-            "cyx industrial"
+            "NiPoGi",
+            "CYX Industrial"
         ],
         "seenOn": [
             "kakaku.com",
@@ -3247,7 +3247,7 @@
         ],
         "names": [
             "Videostrong",
-            "mecool"
+            "MECOOL"
         ],
         "seenOn": [
             "ameblo.jp",
@@ -3284,7 +3284,7 @@
         ],
         "names": [
             "AYANEO",
-            "aya neo",
+            "AYA NEO",
             "アヤネオ"
         ],
         "seenOn": [
@@ -3304,8 +3304,8 @@
         ],
         "names": [
             "One-Netbook",
-            "onexplayer",
-            "aokzoe",
+            "OneXPlayer",
+            "AOKZOE",
             "エーオーケー・ゾーイ"
         ],
         "seenOn": [
@@ -3344,7 +3344,7 @@
         ],
         "names": [
             "GPD",
-            "gamepad digital"
+            "GamePad Digital"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -3483,7 +3483,7 @@
             "xp-pen.com"
         ],
         "names": [
-            "xp-pen",
+            "XP-PEN",
             "XPPen"
         ],
         "seenOn": [
@@ -3790,7 +3790,7 @@
         ],
         "names": [
             "Akko",
-            "monsgeek"
+            "MonsGeek"
         ],
         "seenOn": [
             "kakaku.com",
@@ -3954,7 +3954,7 @@
         ],
         "names": [
             "Colorful",
-            "segotep",
+            "Segotep",
             "七彩虹"
         ],
         "seenOn": [
@@ -4074,7 +4074,7 @@
         ],
         "domains": [],
         "names": [
-            "gloway",
+            "Gloway",
             "光威"
         ],
         "seenOn": [
@@ -4134,7 +4134,7 @@
         ],
         "names": [
             "TP-Link",
-            "tapo"
+            "Tapo"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -4294,7 +4294,7 @@
         "domains": [],
         "names": [
             "Bitmain",
-            "antminer",
+            "Antminer",
             "比特大陆",
             "比特大陸",
             "ビットメイン"
@@ -4383,7 +4383,7 @@
         "domains": [],
         "names": [
             "YMTC",
-            "yangtze memory",
+            "Yangtze Memory",
             "长江存储"
         ],
         "seenOn": [
@@ -4401,7 +4401,7 @@
         "domains": [],
         "names": [
             "CXMT",
-            "changxin memory",
+            "ChangXin Memory",
             "长鑫存储"
         ],
         "seenOn": [
@@ -4556,7 +4556,7 @@
         ],
         "domains": [],
         "names": [
-            "hua hong semiconductor",
+            "Hua Hong Semiconductor",
             "华虹半导体"
         ],
         "seenOn": [
@@ -4576,8 +4576,8 @@
         ],
         "names": [
             "Espressif",
-            "esp32",
-            "esp8266",
+            "ESP32",
+            "ESP8266",
             "乐鑫"
         ],
         "seenOn": [
@@ -4597,7 +4597,7 @@
         ],
         "names": [
             "GigaDevice",
-            "gd32",
+            "GD32",
             "兆易创新"
         ],
         "seenOn": [
@@ -4614,9 +4614,9 @@
         ],
         "domains": [],
         "names": [
-            "ch340",
-            "ch343",
-            "qinheng"
+            "CH340",
+            "CH343",
+            "Qinheng"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -4632,7 +4632,7 @@
         ],
         "domains": [],
         "names": [
-            "orange pi",
+            "Orange Pi",
             "Shenzhen Xunlong"
         ],
         "seenOn": [
@@ -4652,9 +4652,9 @@
             "lcsc.com"
         ],
         "names": [
-            "jlcpcb",
-            "lcsc",
-            "easyeda"
+            "JLCPCB",
+            "LCSC",
+            "EasyEDA"
         ],
         "seenOn": [
             "hn.algolia.com",
@@ -4689,7 +4689,7 @@
         "domains": [],
         "names": [
             "Seeed Studio",
-            "seeed"
+            "Seeed"
         ],
         "seenOn": [
             "kakaku.com",
@@ -4740,7 +4740,7 @@
         "domains": [],
         "names": [
             "Zhongji Innolight",
-            "innolight",
+            "Innolight",
             "中際旭創",
             "中际旭创"
         ],
@@ -4829,7 +4829,7 @@
         "domains": [],
         "names": [
             "UNISOC",
-            "spreadtrum",
+            "Spreadtrum",
             "紫光展鋭",
             "紫光展锐"
         ],
@@ -4913,7 +4913,7 @@
         "names": [
             "UGREEN",
             "ユーグリーン",
-            "nexode"
+            "Nexode"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -4951,7 +4951,7 @@
             "yioumai.cn"
         ],
         "names": [
-            "nimaso",
+            "NIMASO",
             "ニマソ",
             "NIKSA"
         ],
@@ -5109,9 +5109,9 @@
         ],
         "names": [
             "RAVPower",
-            "taotronics",
-            "hootoo",
-            "sunvalley group",
+            "TaoTronics",
+            "HooToo",
+            "Sunvalley Group",
             "VAVA"
         ],
         "seenOn": [
@@ -5214,7 +5214,7 @@
         ],
         "names": [
             "Sharge",
-            "shargeek"
+            "Shargeek"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -5326,7 +5326,7 @@
         ],
         "names": [
             "Edifier",
-            "airpulse",
+            "AirPulse",
             "エディファイア"
         ],
         "seenOn": [
@@ -5548,7 +5548,7 @@
         "names": [
             "SIVGA",
             "シブガ",
-            "sendy audio"
+            "Sendy Audio"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -5872,7 +5872,7 @@
         ],
         "domains": [],
         "names": [
-            "ibasso"
+            "iBasso"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -5892,8 +5892,8 @@
         ],
         "names": [
             "Zidoo",
-            "eversolo",
-            "luxsin"
+            "Eversolo",
+            "Luxsin"
         ],
         "seenOn": [
             "hn.algolia.com",
@@ -5910,7 +5910,7 @@
         "domains": [],
         "names": [
             "KZ Acoustics",
-            "knowledge zenith"
+            "Knowledge Zenith"
         ],
         "seenOn": [
             "amazon.ca",
@@ -5942,7 +5942,7 @@
         ],
         "domains": [],
         "names": [
-            "aune audio"
+            "Aune Audio"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -6013,7 +6013,7 @@
             "zepp.com"
         ],
         "names": [
-            "amazfit",
+            "Amazfit",
             "アマズフィット"
         ],
         "seenOn": [
@@ -6050,7 +6050,7 @@
         "domains": [],
         "names": [
             "KOSPET",
-            "amazwear"
+            "Amazwear"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -6188,7 +6188,7 @@
         "domains": [],
         "names": [
             "LeEco",
-            "letv",
+            "LeTV",
             "乐视"
         ],
         "seenOn": [
@@ -6435,7 +6435,7 @@
         "domains": [],
         "names": [
             "Mooer Audio",
-            "mooer"
+            "Mooer"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -6644,7 +6644,7 @@
             "obsbot.jp"
         ],
         "names": [
-            "obsbot"
+            "OBSBOT"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -6831,8 +6831,8 @@
             "thypoch.com"
         ],
         "names": [
-            "dzofilm",
-            "thypoch",
+            "DZOFILM",
+            "Thypoch",
             "タイポッシュ"
         ],
         "seenOn": [
@@ -6889,7 +6889,7 @@
             "laowacine.com"
         ],
         "names": [
-            "laowa",
+            "Laowa",
             "ラオワ",
             "Venus Optics"
         ],
@@ -6909,7 +6909,7 @@
             "zyoptics.net"
         ],
         "names": [
-            "mitakon",
+            "Mitakon",
             "中一光学"
         ],
         "seenOn": [
@@ -7060,7 +7060,7 @@
         ],
         "names": [
             "Nanlite",
-            "nanguang",
+            "Nanguang",
             "ナンライト"
         ],
         "seenOn": [
@@ -7212,7 +7212,7 @@
         ],
         "names": [
             "Hikvision",
-            "ezviz",
+            "EZVIZ",
             "ハイクビジョン"
         ],
         "seenOn": [
@@ -7232,7 +7232,7 @@
         ],
         "names": [
             "Dahua",
-            "imou",
+            "Imou",
             "ダーファ・テクノロジー"
         ],
         "seenOn": [
@@ -7250,7 +7250,7 @@
         "domains": [],
         "names": [
             "Autel",
-            "autel robotics",
+            "Autel Robotics",
             "オーテル ロボティクス",
             "オーテルロボティクス"
         ],
@@ -7335,7 +7335,7 @@
             "hoverair.com"
         ],
         "names": [
-            "hoverair",
+            "HoverAir",
             "Zero Zero Robotics"
         ],
         "seenOn": [
@@ -7460,9 +7460,9 @@
             "navimow.com"
         ],
         "names": [
-            "ninebot",
-            "navimow",
-            "segway"
+            "Ninebot",
+            "Navimow",
+            "Segway"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -7482,7 +7482,7 @@
         ],
         "names": [
             "Kingsmith",
-            "walkingpad"
+            "WalkingPad"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -7559,7 +7559,7 @@
         ],
         "names": [
             "NIO",
-            "onvo"
+            "ONVO"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -7618,16 +7618,16 @@
             "cheryinternational.com"
         ],
         "names": [
-            "omoda",
-            "jaecoo",
-            "exeed",
-            "jetour",
+            "OMODA",
+            "JAECOO",
+            "EXEED",
+            "Jetour",
             "奇瑞",
             "オモダ",
             "ジェイクー",
             "Chery",
             "Karry",
-            "tiggo"
+            "Tiggo"
         ],
         "seenOn": [
             "amazon.ca",
@@ -7647,7 +7647,7 @@
         "names": [
             "GWM",
             "Great Wall Motor",
-            "haval",
+            "Haval",
             "长城汽车"
         ],
         "seenOn": [
@@ -7689,12 +7689,12 @@
         ],
         "names": [
             "Changan",
-            "deepal",
-            "avatr",
+            "Deepal",
+            "AVATR",
             "长安汽车",
             "Oshan",
             "長安汽車",
-            "changan automobile"
+            "Changan Automobile"
         ],
         "seenOn": [
             "amazon.ca",
@@ -7714,13 +7714,13 @@
         ],
         "names": [
             "GAC",
-            "hyptec",
+            "Hyptec",
             "广汽",
             "広州汽車",
             "GAC Trumpchi",
             "広汽三菱",
-            "gac motor",
-            "trumpchi",
+            "GAC Motor",
+            "Trumpchi",
             "传祺",
             "傳祺"
         ],
@@ -7783,7 +7783,7 @@
         "domains": [],
         "names": [
             "FAW",
-            "hongqi",
+            "Hongqi",
             "一汽",
             "红旗汽车"
         ],
@@ -7802,7 +7802,7 @@
         "domains": [],
         "names": [
             "AITO",
-            "seres group",
+            "Seres Group",
             "赛力斯"
         ],
         "seenOn": [
@@ -7895,7 +7895,7 @@
         ],
         "names": [
             "Ulanzi",
-            "falcam"
+            "Falcam"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -7953,7 +7953,7 @@
         "names": [
             "Godox",
             "ゴドックス",
-            "knowled"
+            "Knowled"
         ],
         "seenOn": [
             "qoo10.jp",
@@ -7970,8 +7970,8 @@
         "domains": [],
         "names": [
             "宇通",
-            "yutong bus",
-            "zhengzhou yutong"
+            "Yutong Bus",
+            "Zhengzhou Yutong"
         ],
         "seenOn": [
             "shopping.yahoo.co.jp",
@@ -7988,7 +7988,7 @@
         "domains": [],
         "names": [
             "Desay",
-            "desay sv",
+            "Desay SV",
             "德赛西威",
             "德賽西威",
             "德赛电池",
@@ -8041,7 +8041,7 @@
         "domains": [],
         "names": [
             "Jiangling Motors",
-            "landwind",
+            "Landwind",
             "江铃汽车",
             "江鈴汽車"
         ],
@@ -8059,10 +8059,10 @@
         ],
         "domains": [],
         "names": [
-            "arcfox",
+            "Arcfox",
             "BAIC",
-            "baic motor",
-            "baic group",
+            "BAIC Motor",
+            "BAIC Group",
             "北汽",
             "北京汽車集団"
         ],
@@ -8262,7 +8262,7 @@
         "domains": [],
         "names": [
             "Sur-Ron",
-            "surron"
+            "Surron"
         ],
         "seenOn": [
             "amazon.ca",
@@ -8431,7 +8431,7 @@
             "TCL",
             "CSOT",
             "华星光电",
-            "nxtpaper"
+            "NXTPAPER"
         ],
         "seenOn": [
             "5ch.net",
@@ -8561,7 +8561,7 @@
         "domains": [],
         "names": [
             "Midea",
-            "comfee",
+            "Comfee",
             "コンフィー"
         ],
         "seenOn": [
@@ -8706,7 +8706,7 @@
         "names": [
             "Roborock",
             "ロボロック",
-            "qrevo"
+            "Qrevo"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -8747,9 +8747,9 @@
         ],
         "names": [
             "Ecovacs",
-            "tineco",
-            "deebot",
-            "winbot",
+            "Tineco",
+            "DEEBOT",
+            "WINBOT",
             "エコバックス",
             "ティネコ",
             "科沃斯"
@@ -8969,7 +8969,7 @@
         ],
         "domains": [],
         "names": [
-            "gree",
+            "Gree",
             "Gree Electric",
             "格力电器",
             "格力"
@@ -9332,7 +9332,7 @@
         ],
         "names": [
             "JinkoSolar",
-            "jinko solar",
+            "Jinko Solar",
             "晶科能源"
         ],
         "seenOn": [
@@ -9352,7 +9352,7 @@
         ],
         "names": [
             "Trina Solar",
-            "trinasolar",
+            "Trinasolar",
             "天合光能"
         ],
         "seenOn": [
@@ -9461,12 +9461,12 @@
             "miHoYo",
             "HoYoverse",
             "Cognosphere",
-            "hoyolab",
-            "genshin",
-            "genshin impact",
-            "honkai",
-            "zenless zone zero",
-            "tears of themis",
+            "HoYoLAB",
+            "Genshin",
+            "Genshin Impact",
+            "Honkai",
+            "Zenless Zone Zero",
+            "Tears of Themis",
             "ミホヨ",
             "ホヨバ",
             "原神",
@@ -9495,7 +9495,7 @@
         ],
         "names": [
             "Kuro Games",
-            "wuthering waves",
+            "Wuthering Waves",
             "鳴潮",
             "グレイレイヴン"
         ],
@@ -9517,7 +9517,7 @@
         "names": [
             "Hypergryph",
             "Gryphline",
-            "arknights",
+            "Arknights",
             "アークナイツ"
         ],
         "seenOn": [
@@ -9538,7 +9538,7 @@
         "names": [
             "Manjuu",
             "YongShi",
-            "azur lane",
+            "Azur Lane",
             "アズールレーン"
         ],
         "seenOn": [
@@ -9556,7 +9556,7 @@
         "domains": [],
         "names": [
             "Game Science",
-            "black myth",
+            "Black Myth",
             "黒神話"
         ],
         "seenOn": [
@@ -9580,10 +9580,10 @@
             "Perfect World",
             "Perfect World Games",
             "Hotta Studio",
-            "tower of fantasy",
+            "Tower of Fantasy",
             "幻塔",
-            "neverness to everness",
-            "jade dynasty",
+            "Neverness to Everness",
+            "Jade Dynasty",
             "Steam China",
             "パーフェクト・ワールド"
         ],
@@ -9605,8 +9605,8 @@
         "names": [
             "Papergames",
             "Infold Games",
-            "love and deepspace",
-            "infinity nikki",
+            "Love and Deepspace",
+            "Infinity Nikki",
             "恋と深空",
             "インフィニティニキ",
             "ミラクルニキ",
@@ -9631,7 +9631,7 @@
         "names": [
             "Sunborn",
             "SUNBORN Information",
-            "girls frontline",
+            "Girls Frontline",
             "Girls' Frontline",
             "ドールズフロントライン",
             "少女前線"
@@ -9674,8 +9674,8 @@
             "maj-soul.com"
         ],
         "names": [
-            "mahjong soul",
-            "mahjongsoul",
+            "Mahjong Soul",
+            "MahjongSoul",
             "雀魂",
             "じゃんたま"
         ],
@@ -9717,10 +9717,10 @@
             "gujiangame.com"
         ],
         "names": [
-            "ash echoes",
+            "Ash Echoes",
             "アッシュエコーズ",
             "古剑奇谭",
-            "swords of legends"
+            "Swords of Legends"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -9754,7 +9754,7 @@
         "domains": [],
         "names": [
             "Ultizero Games",
-            "lost soul aside"
+            "Lost Soul Aside"
         ],
         "seenOn": [
             "gematsu.com",
@@ -9790,7 +9790,7 @@
             "strinova.com"
         ],
         "names": [
-            "strinova",
+            "Strinova",
             "ストリノヴァ"
         ],
         "seenOn": [
@@ -9809,7 +9809,7 @@
             "dna-panstudio.com"
         ],
         "names": [
-            "duet night abyss",
+            "Duet Night Abyss",
             "デュエットナイトアビス"
         ],
         "seenOn": [
@@ -9830,8 +9830,8 @@
         ],
         "names": [
             "Moonton",
-            "mobile legends",
-            "watcher of realms"
+            "Mobile Legends",
+            "Watcher of Realms"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -9851,8 +9851,8 @@
         ],
         "names": [
             "Century Games",
-            "whiteout survival",
-            "kingshot",
+            "Whiteout Survival",
+            "Kingshot",
             "ホワイトアウト・サバイバル",
             "ホワサバ"
         ],
@@ -9875,7 +9875,7 @@
             "S-GAME",
             "S-GAME Studio",
             "S-GAME Publishing",
-            "phantom blade zero",
+            "Phantom Blade Zero",
             "影之刃零"
         ],
         "seenOn": [
@@ -9897,8 +9897,8 @@
         "names": [
             "Seasun Games",
             "Amazing Seasun Games",
-            "snowbreak",
-            "mecha break",
+            "Snowbreak",
+            "Mecha Break",
             "西山居"
         ],
         "seenOn": [
@@ -9919,10 +9919,10 @@
         ],
         "names": [
             "Lilith Games",
-            "rise of kingdoms",
-            "afk arena",
-            "afk journey",
-            "call of dragons"
+            "Rise of Kingdoms",
+            "AFK Arena",
+            "AFK Journey",
+            "Call of Dragons"
         ],
         "seenOn": [
             "chiebukuro.yahoo.co.jp",
@@ -9941,8 +9941,8 @@
         ],
         "names": [
             "Farlight Games",
-            "farlight 84",
-            "dislyte"
+            "Farlight 84",
+            "Dislyte"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -9961,11 +9961,11 @@
             "igg.jp"
         ],
         "names": [
-            "lords mobile",
+            "Lords Mobile",
             "ロードモバイル",
-            "castle clash",
-            "viking rise",
-            "time princess"
+            "Castle Clash",
+            "Viking Rise",
+            "Time Princess"
         ],
         "seenOn": [
             "ameblo.jp",
@@ -9984,7 +9984,7 @@
         ],
         "names": [
             "Yostar",
-            "stella sora"
+            "Stella Sora"
         ],
         "seenOn": [
             "gamedeveloper.com",
@@ -10003,11 +10003,11 @@
         ],
         "names": [
             "XD",
-            "sausage man",
-            "torchlight infinite",
+            "Sausage Man",
+            "Torchlight Infinite",
             "Torchlight: Infinite",
-            "sword of convallaria",
-            "heartopia"
+            "Sword of Convallaria",
+            "Heartopia"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -10025,7 +10025,7 @@
         "names": [
             "Shengqu Games",
             "Shanda Games",
-            "shanda"
+            "Shanda"
         ],
         "seenOn": [
             "amazon.ca",
@@ -10078,11 +10078,11 @@
         "names": [
             "FunPlus",
             "FunPlus International",
-            "state of survival",
-            "king of avalon",
-            "guns of glory",
-            "sea of conquest",
-            "dc dark legion"
+            "State of Survival",
+            "King of Avalon",
+            "Guns of Glory",
+            "Sea of Conquest",
+            "DC Dark Legion"
         ],
         "seenOn": [
             "amazon.co.jp",
@@ -10103,7 +10103,7 @@
         "names": [
             "Changyou",
             "畅游",
-            "dragon oath"
+            "Dragon Oath"
         ],
         "seenOn": [
             "amazon.ca",
@@ -10124,7 +10124,7 @@
             "NetDragon Websoft Inc",
             "NetDragon",
             "网龙",
-            "tiger knight"
+            "Tiger Knight"
         ],
         "seenOn": [
             "asia.nikkei.com",
@@ -10145,10 +10145,10 @@
             "YOUZU (SINGAPORE) PTE. LTD.",
             "Yoozoo (Singapore) Pte. Ltd",
             "Yoozoo",
-            "youzu",
+            "Youzu",
             "游族",
-            "league of angels",
-            "infinity kingdom"
+            "League of Angels",
+            "Infinity Kingdom"
         ],
         "seenOn": [
             "hn.algolia.com",
@@ -10168,7 +10168,7 @@
             "Gunfire Reborn Studio",
             "Duoyi",
             "多益",
-            "gunfire reborn"
+            "Gunfire Reborn"
         ],
         "seenOn": [
             "amazon.ca",
@@ -10254,8 +10254,8 @@
         "domains": [],
         "names": [
             "Cocos",
-            "cocos2d-x",
-            "cocos creator",
+            "Cocos2d-x",
+            "Cocos Creator",
             "触控科技"
         ],
         "seenOn": [
@@ -10276,7 +10276,7 @@
         "names": [
             "Elex",
             "智明星通",
-            "clash of kings"
+            "Clash of Kings"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -10525,8 +10525,8 @@
         ],
         "names": [
             "Pathea Games",
-            "my time at portia",
-            "my time at sandrock"
+            "My Time at Portia",
+            "My Time at Sandrock"
         ],
         "seenOn": [
             "amazon.ca",
@@ -10555,7 +10555,7 @@
         "domains": [],
         "names": [
             "Gamera Game",
-            "dyson sphere program"
+            "Dyson Sphere Program"
         ],
         "seenOn": [
             "hn.algolia.com",
@@ -10687,7 +10687,7 @@
         "domains": [],
         "names": [
             "Chi Forest",
-            "genki forest",
+            "Genki Forest",
             "元气森林",
             "元気森林"
         ],
@@ -10705,7 +10705,7 @@
         ],
         "domains": [],
         "names": [
-            "naixue",
+            "Naixue",
             "奈雪的茶",
             "奈雪の茶"
         ],
@@ -10779,7 +10779,7 @@
         ],
         "names": [
             "Flower Knows",
-            "flowerknows",
+            "Flowerknows",
             "花知晓"
         ],
         "seenOn": [
@@ -10798,8 +10798,8 @@
             "yatsenglobal.com"
         ],
         "names": [
-            "yatsen holding",
-            "perfect diary",
+            "Yatsen Holding",
+            "Perfect Diary",
             "完美日记",
             "パーフェクトダイアリー"
         ],
@@ -10818,7 +10818,7 @@
         "domains": [],
         "names": [
             "Focallure",
-            "pinkflash"
+            "PINKFLASH"
         ],
         "seenOn": [
             "kakaku.com",
@@ -10871,7 +10871,7 @@
             "Pop Mart",
             "泡泡玛特",
             "ポップマート",
-            "labubu",
+            "Labubu",
             "ラブブ"
         ],
         "seenOn": [
@@ -10910,7 +10910,7 @@
             "lkcoffee.com"
         ],
         "names": [
-            "luckin",
+            "Luckin",
             "瑞幸咖啡"
         ],
         "seenOn": [
@@ -11248,7 +11248,7 @@
             "老干媽",
             "老干妈",
             "Laoganma",
-            "lao gan ma",
+            "Lao Gan Ma",
             "ラオガンマ",
             "ローカンマ"
         ],
@@ -11465,7 +11465,7 @@
         ],
         "domains": [],
         "names": [
-            "gujing gong",
+            "Gujing Gong",
             "古井貢酒",
             "古井贡酒"
         ],
@@ -11485,7 +11485,7 @@
         "names": [
             "China Mobile",
             "中国移动",
-            "cmlink",
+            "CMLink",
             "中国移動通信"
         ],
         "seenOn": [
@@ -11634,7 +11634,7 @@
         "domains": [],
         "names": [
             "H World Group",
-            "huazhu",
+            "Huazhu",
             "华住",
             "汉庭"
         ],
@@ -12141,7 +12141,7 @@
         ],
         "domains": [],
         "names": [
-            "china post group",
+            "China Post Group",
             "中国郵政",
             "中国邮政",
             "China Post",
@@ -12164,7 +12164,7 @@
             "中国国家鉄路集団",
             "中国国家铁路集团",
             "中国鉄路",
-            "china railway",
+            "China Railway",
             "China State Railway Group",
             "中国铁路"
         ],
@@ -12218,7 +12218,7 @@
         ],
         "domains": [],
         "names": [
-            "zhongzhi enterprise group",
+            "Zhongzhi Enterprise Group",
             "中植企業集団",
             "中植企业集团",
             "Zhongzhi",
@@ -12258,7 +12258,7 @@
         "names": [
             "華潤創業",
             "华润创业",
-            "china resources enterprise",
+            "China Resources Enterprise",
             "華潤集団",
             "华润集团"
         ],
@@ -12278,7 +12278,7 @@
         "names": [
             "融創中国",
             "融创中国",
-            "sunac"
+            "Sunac"
         ],
         "seenOn": [
             "ameblo.jp",
@@ -12294,7 +12294,7 @@
         ],
         "domains": [],
         "names": [
-            "dalian wanda",
+            "Dalian Wanda",
             "Wanda Group",
             "大連万達",
             "万达集团",
@@ -12315,7 +12315,7 @@
         ],
         "domains": [],
         "names": [
-            "ping an insurance",
+            "Ping An Insurance",
             "中国平安保険",
             "中国平安保险"
         ],
@@ -12386,7 +12386,7 @@
         ],
         "domains": [],
         "names": [
-            "anbang insurance",
+            "Anbang Insurance",
             "安邦保険",
             "安邦保险",
             "Anbang"
@@ -12603,8 +12603,8 @@
         ],
         "domains": [],
         "names": [
-            "coco cartoon",
-            "ne zha 2",
+            "Coco Cartoon",
+            "Ne Zha 2",
             "哪吒之魔童闹海"
         ],
         "seenOn": [
@@ -12638,8 +12638,8 @@
         ],
         "domains": [],
         "names": [
-            "bgi group",
-            "bgi genomics",
+            "BGI Group",
+            "BGI Genomics",
             "华大基因"
         ],
         "seenOn": [
@@ -12840,7 +12840,7 @@
         "names": [
             "三一重工",
             "三一集团",
-            "sany heavy industry",
+            "Sany Heavy Industry",
             "Sany",
             "三一集團",
             "三一重機"
@@ -12958,7 +12958,7 @@
             "中国航空工業集団",
             "中国航空工业集团",
             "AVIC",
-            "aviation industry corporation of china",
+            "Aviation Industry Corporation of China",
             "中航工業"
         ],
         "seenOn": [
@@ -13012,7 +13012,7 @@
         ],
         "domains": [],
         "names": [
-            "china aerospace science and technology corporation",
+            "China Aerospace Science and Technology Corporation",
             "中国航天科技集団",
             "中国航天科技集团",
             "中国航天科技集團"
@@ -13163,8 +13163,8 @@
         "domains": [],
         "names": [
             "Sanhua",
-            "zhejiang sanhua",
-            "sanhua holding",
+            "Zhejiang Sanhua",
+            "Sanhua Holding",
             "三花智控",
             "三花控股"
         ],
@@ -13201,7 +13201,7 @@
         "domains": [],
         "names": [
             "Wanxiang",
-            "wanxiang group",
+            "Wanxiang Group",
             "万向集团",
             "萬向集團"
         ],
@@ -13237,7 +13237,7 @@
         ],
         "domains": [],
         "names": [
-            "unisplendour",
+            "Unisplendour",
             "紫光股份",
             "紫光集団",
             "Tsinghua Unigroup",
@@ -13460,7 +13460,7 @@
         "names": [
             "国家電網",
             "国家电网",
-            "state grid corporation of china",
+            "State Grid Corporation of China",
             "ステートグリッド"
         ],
         "seenOn": [
@@ -13479,7 +13479,7 @@
         "names": [
             "宝山鋼鉄",
             "宝山钢铁",
-            "baosteel",
+            "Baosteel",
             "宝鋼",
             "宝钢"
         ],
@@ -13498,7 +13498,7 @@
         "domains": [],
         "names": [
             "Yingli Solar",
-            "yingli green energy",
+            "Yingli Green Energy",
             "インリーソーラー",
             "英利緑色能源",
             "英利绿色能源"
@@ -13553,7 +13553,7 @@
         ],
         "domains": [],
         "names": [
-            "alldocube"
+            "ALLDOCUBE"
         ],
         "seenOn": [
             "askul.co.jp",
@@ -13569,7 +13569,7 @@
         ],
         "domains": [],
         "names": [
-            "aoviho",
+            "Aoviho",
             "アオビホ"
         ],
         "seenOn": [
@@ -13586,7 +13586,7 @@
         ],
         "domains": [],
         "names": [
-            "cacencan"
+            "CACENCAN"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -13602,12 +13602,12 @@
         ],
         "domains": [],
         "names": [
-            "canshn"
+            "CANSHN"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
-            "amazon.ca",
-            "kakaku.com"
+            "kakaku.com",
+            "amazon.co.jp"
         ],
         "note": "US trademark owner Shenzhen Xinxinzhihuo Trading; Amazon.co.jp seller in Shenzhen"
     },
@@ -13618,12 +13618,12 @@
         ],
         "domains": [],
         "names": [
-            "esr"
+            "ESR"
         ],
         "seenOn": [
-            "amazon.ca",
             "search.rakuten.co.jp",
-            "kakaku.com"
+            "kakaku.com",
+            "askul.co.jp"
         ],
         "note": "Electronic Silk Road (Shenzhen) Tech, founded 2009 (LinkedIn, Mistergadget); Amazon.co.jp seller in Shenzhen"
     },
@@ -13634,12 +13634,12 @@
         ],
         "domains": [],
         "names": [
-            "eviciv"
+            "EVICIV"
         ],
         "seenOn": [
-            "amazon.ca",
             "kakaku.com",
-            "shopping.yahoo.co.jp"
+            "shopping.yahoo.co.jp",
+            "qoo10.jp"
         ],
         "note": "US and EU trademark owner Shenzhen Dushang Technology; Amazon.co.jp seller a Hong Kong front"
     },
@@ -13650,12 +13650,12 @@
         ],
         "domains": [],
         "names": [
-            "fifine"
+            "FIFINE"
         ],
         "seenOn": [
-            "amazon.ca",
             "search.rakuten.co.jp",
-            "kakaku.com"
+            "kakaku.com",
+            "shopping.yahoo.co.jp"
         ],
         "note": "US trademark owner Shenzhen Xunweijia Technology Development; Amazon.co.jp seller a Hong Kong front"
     },
@@ -13666,7 +13666,7 @@
         ],
         "domains": [],
         "names": [
-            "fulng"
+            "FULNG"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -13682,12 +13682,12 @@
         ],
         "domains": [],
         "names": [
-            "gaahleri"
+            "Gaahleri"
         ],
         "seenOn": [
             "amazon.co.jp",
-            "amazon.ca",
-            "search.rakuten.co.jp"
+            "search.rakuten.co.jp",
+            "kakaku.com"
         ],
         "note": "Its own company, Gaahleri Import & Export Suzhou, is the Amazon.co.jp seller"
     },
@@ -13698,7 +13698,7 @@
         ],
         "domains": [],
         "names": [
-            "guitto"
+            "GUITTO"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -13714,7 +13714,7 @@
         ],
         "domains": [],
         "names": [
-            "hagoogi",
+            "HAGOOGI",
             "ハゴオギ"
         ],
         "seenOn": [
@@ -13731,7 +13731,7 @@
         ],
         "domains": [],
         "names": [
-            "hansleep"
+            "Hansleep"
         ],
         "seenOn": [
             "kakaku.com",
@@ -13747,12 +13747,12 @@
         ],
         "domains": [],
         "names": [
-            "jsaux"
+            "JSAUX"
         ],
         "seenOn": [
-            "amazon.ca",
             "kakaku.com",
-            "search.rakuten.co.jp"
+            "search.rakuten.co.jp",
+            "qoo10.jp"
         ],
         "note": "US trademark owner Shenzhenshi Wu Yi Shi Technology, also the Amazon.co.jp seller (Facebook page: 深圳市无意识科技)"
     },
@@ -13763,12 +13763,12 @@
         ],
         "domains": [],
         "names": [
-            "lanmu"
+            "LANMU"
         ],
         "seenOn": [
-            "kakaku.com",
             "search.rakuten.co.jp",
-            "amazon.ca"
+            "kakaku.com",
+            "shopping.yahoo.co.jp"
         ],
         "note": "US trademark owner Guangzhou Lanmu Trade; Amazon.co.jp seller in Guangzhou"
     },
@@ -13779,12 +13779,12 @@
         ],
         "domains": [],
         "names": [
-            "miracase"
+            "Miracase"
         ],
         "seenOn": [
-            "amazon.ca",
             "search.rakuten.co.jp",
-            "kakaku.com"
+            "kakaku.com",
+            "shopping.yahoo.co.jp"
         ],
         "note": "Shenzhen Suren Cross-border E-commerce (UK and Australian trademark; its about page says Shenzhen, 2005), also the Amazon.co.jp seller"
     },
@@ -13795,12 +13795,12 @@
         ],
         "domains": [],
         "names": [
-            "mlikero"
+            "Mlikero"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
             "kakaku.com",
-            "amazon.ca"
+            "shopping.yahoo.co.jp"
         ],
         "note": "US trademark owner an individual in Hunan; its about page names a Hong Kong company; Amazon.co.jp seller in Shenzhen"
     },
@@ -13811,7 +13811,7 @@
         ],
         "domains": [],
         "names": [
-            "mshomely"
+            "MSHOMELY"
         ],
         "seenOn": [
             "kakaku.com",
@@ -13830,9 +13830,9 @@
             "stedi"
         ],
         "seenOn": [
-            "amazon.ca",
             "search.rakuten.co.jp",
-            "kakaku.com"
+            "kakaku.com",
+            "shopping.yahoo.co.jp"
         ],
         "note": "US and UK trademark owner Shenzhen Stellite Technology, also the Amazon.co.jp seller"
     },
@@ -13843,7 +13843,7 @@
         ],
         "domains": [],
         "names": [
-            "svoko"
+            "Svoko"
         ],
         "seenOn": [
             "kakaku.com",
@@ -13859,12 +13859,12 @@
         ],
         "domains": [],
         "names": [
-            "syncwire"
+            "SYNCWIRE"
         ],
         "seenOn": [
             "kakaku.com",
-            "amazon.ca",
-            "search.rakuten.co.jp"
+            "search.rakuten.co.jp",
+            "shopping.yahoo.co.jp"
         ],
         "note": "Shenzhen Leaderment Technology (Alibaba company profile); Amazon.co.jp seller in Shenzhen"
     },
@@ -13875,7 +13875,7 @@
         ],
         "domains": [],
         "names": [
-            "tecnock"
+            "Tecnock"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -13891,7 +13891,7 @@
         ],
         "domains": [],
         "names": [
-            "tessan",
+            "TESSAN",
             "テッサン"
         ],
         "seenOn": [
@@ -13908,12 +13908,12 @@
         ],
         "domains": [],
         "names": [
-            "wolfbox"
+            "WOLFBOX"
         ],
         "seenOn": [
-            "amazon.ca",
             "search.rakuten.co.jp",
-            "kakaku.com"
+            "kakaku.com",
+            "shopping.yahoo.co.jp"
         ],
         "note": "US and EU trademark owner Huzhou Dingchen Trading; Newegg says Hangzhou head office; Amazon.co.jp seller in Huzhou"
     },
@@ -13924,7 +13924,7 @@
         ],
         "domains": [],
         "names": [
-            "yilaie"
+            "YiLaie"
         ],
         "seenOn": [
             "search.rakuten.co.jp",
@@ -13940,12 +13940,12 @@
         ],
         "domains": [],
         "names": [
-            "zealsound"
+            "ZealSound"
         ],
         "seenOn": [
             "kakaku.com",
             "search.rakuten.co.jp",
-            "amazon.ca"
+            "amazon.co.jp"
         ],
         "note": "US trademark owner Shenzhen Junruicheng Electronics; Amazon.co.jp seller in Shenzhen"
     }
